@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: poppins, sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(135deg, #003050, #40005a);
+    color: #fff;
+    background-attachment: fixed;
+}
+.Container{
+    margin: 12%;
+    width: 90%;
+    max-width: 700px;
+}
+.Password-Container{
+    width: 80%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background: #fff;
+    color: #333;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    border-radius: 5px;
+}
+.Container h1{
+    font-size: 45px;
+    font-weight: 500;
+}
+.Container h1 span{
+    color: #9b59b6;
+    border-bottom: 4px solid #9b59b6;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+/* .passwordlength{
+    margin-top: 30px;
+}
+.passwordlength input{
+    width: 31%;
+    height: 50px;
+    padding-left: 7px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+    border: none;
+    outline: none;
+} */
+.Password-Container img{
+    width: 30px;
+    cursor: pointer;
+}
+.Password-Container input{
+    width: 100%;
+    height: 30px;
+    font-size: 24px;
+    font-weight: 500;
+    color: #333;
+    border: none;
+    outline: none;
+}
+.Container button img{
+    width: 28px;
+    margin-right: 10px;
+}
+.Container button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #9b59b6;
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 16px 26px;
+    font-size: 22px;
+    font-weight: 300;
+    border-radius: 5px;
+    cursor: pointer;
+}
